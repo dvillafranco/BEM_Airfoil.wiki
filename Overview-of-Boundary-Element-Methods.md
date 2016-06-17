@@ -7,3 +7,11 @@ The boundary integral equation to the governing partial differential equation is
 <p align="center">
 <img src="https://github.com/dvillafranco/BEM_Airfoil/blob/master/wiki_images/airfoil_panel.png" width = "350" height = "160">
 </p>
+
+In the code being used, the singularities defined at the collocation points are made up of a combination of sources and doublets. Influence coefficients may be defined such that the influence of all the other sources and doublets at the other collocation points on a single collocation point can be written in matrix form. In the formation of these influence coefficients, the inherent non-penetration boundary condition is imposed. This essentially governs the fluid flow around the geometry in consideration. For the flow not to 'enter' the geometry, the normal component of the velocity of the flow at the surface must be zero. This allows the flow to only travel along the geometry and not through it. In the defined matrix, the strengths of the sources and doublets in this matrix are unknown. On the right hand side of the matrix, we can impose the known potential flows which occur around geometry. As shown below in matrix form, the column vector labeled 'm' refers to the unknown strengths of the singularities. 
+
+<p align="center">
+<img src="https://github.com/dvillafranco/BEM_Airfoil/blob/master/wiki_images/matrix_steady.png" width = "350" height = "160">
+</p>
+
+Once the above matrix is solved, the obtained solution is known as the steady state solution of the panel method code. 
