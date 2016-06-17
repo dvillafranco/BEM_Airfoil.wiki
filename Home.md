@@ -1,6 +1,6 @@
 This is a two-dimensional version of the three-dimensional Boundary Element Method (BEM) code - SOUSSA (Luigi Morino, 1975).
 
-Research described here is conducted by the Unsteady Fluid Mechanics & Acoustics Lab under the directorship of Professor Sheryl Grace of Boston University. To see a list of other research projects, group members, and complete contact information, visit our [group page](http://www.bu.edu/ufmal/). 
+Research described here is conducted by the Unsteady Fluid Mechanics & Acoustics Group under the directorship of Professor Sheryl Grace of Boston University. To see a list of other research projects, group members, and complete contact information, visit our [group page](http://www.bu.edu/ufmal/). 
 
 
 ### **Table of Contents**
