@@ -11,7 +11,7 @@ The figure below shows the path of a vortex traveling downstream with its local 
 </p>
 
 
-From this path of the vortex over the airfoil, the the response is obtained in the time domain and can be converted to the frequency domain typically through the use of a Fast Fourier Transform (fft). The figures below show the time response (left) and the frequency response (right).
+From this path of the vortex over the airfoil, the response is obtained in the time domain and can be converted to the frequency domain typically through the use of a Fast Fourier Transform (fft). The figures below show the time response (left) and the frequency response (right).
 <p align="center">
 <img src = "https://github.com/dvillafranco/BEM_Airfoil/blob/master/wiki_images/bvi_lift_time.png" width = "260" height = "190">    <img src = "https://github.com/dvillafranco/BEM_Airfoil/blob/master/wiki_images/bvi_lift_freq.png" width = "260" height = "180">
 </p>
