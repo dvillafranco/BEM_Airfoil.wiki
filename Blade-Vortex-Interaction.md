@@ -1,1 +1,4 @@
-This will include details about the physical problem being studied (i.e - Blade vortex interaction)
+
+The response of an airfoil to a convecting isolated free vortex is a classical problem in unsteady aerodynamics and aeroacoustics. Known as the Blade Vortex Interaction (BVI) problem, the problem has arisen as an important research topic due to its physical relevance to many situations governed by unsteady flow. It is most known for its use in studying the acoustic footprint of rotating blades in helicopters. In the case of internal turbomachinery flow, it has been used to study the wing response to ingested turbulence. For our purposes, the BVI problem will serve as a method for predicting the broadband excitation of blades in a turbofan engine. 
+
+To study the excitation, the BVI problem requires that the influence of the passing turbulence be decomposed into its spectral components in the frequency domain (i.e _k1, k2, k3_). In this decomposed form, the BVI problem is related to the gust problem of Sears for which there exists an analytical solution. 
