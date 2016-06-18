@@ -4,7 +4,7 @@ Research described here is conducted by the Unsteady Fluid Mechanics & Acoustics
 
 
 ### **Table of Contents**
-* [Overview of Boundary Element Methods](https://github.com/dvillafranco/BEM_Airfoil/wiki/Boundary-Element-Methods)
+* [Boundary Element Methods](https://github.com/dvillafranco/BEM_Airfoil/wiki/Boundary-Element-Methods)
 * [Blade Vortex Interaction](https://github.com/dvillafranco/BEM_Airfoil/wiki/Blade-Vortex-Interaction)
 * [Code Function](https://github.com/dvillafranco/BEM_Airfoil/wiki/Code-Function) 
 * [Results](https://github.com/dvillafranco/BEM_Airfoil/wiki/Results)
