@@ -14,4 +14,4 @@ In the code being used, the singularities defined at the collocation points are 
 <img src="https://github.com/dvillafranco/BEM_Airfoil/blob/master/wiki_images/matrix_steady.png" width = "350" height = "160">
 </p>
 
-Once the above matrix is solved, the obtained solution is known as the steady state solution of the panel method code. It is now of interest to solve the unsteady problem. The problem being solved in the unsteady case is known as the blade vortex interaction problem. Details can be found [here](https://github.com/dvillafranco/BEM_Airfoil/blob/master/bladevortexinteraction)
+Once the above matrix is solved, the obtained solution is known as the steady state solution of the panel method code. It is now of interest to solve the unsteady problem. The problem being solved in the unsteady case is known as the blade vortex interaction problem. Details can be found [here.](https://github.com/dvillafranco/BEM_Airfoil/wiki/Blade-Vortex-Interaction)
