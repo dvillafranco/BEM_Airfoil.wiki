@@ -1,1 +1,1 @@
-![](http://www.bu.edu/brand/files/2012/10/master_logo.gif)
+![](https://github.com/dvillafranco/BEM_Airfoil/blob/master/wiki_images/ENG_MechEng_web_red.gif)
