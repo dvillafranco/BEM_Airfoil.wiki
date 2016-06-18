@@ -1,8 +1,6 @@
 The source code for BEM2d2.f90 with all of its external modules
 in the SRC directory.   This code is a two-dimensional  version
-of the three-dimensional BEM code based on SOUSSA (Luigi Morino, 1975).  
-It currently has some extra stuff laying around in it that 
-is only used in the three-dimensional version.  
+of the three-dimensional BEM code based on SOUSSA (Luigi Morino, 1975). It currently has some extra stuff laying around in it that is only used in the three-dimensional version.  
 
 It only works for incompressible flow at this point.  The 
 effects of compressibility may seem to be included in the source
