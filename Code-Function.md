@@ -13,33 +13,22 @@ flow, the far-field can be determined from Curle's equation. Information
 concerning this can be found in the paper aiaa01.ps also in this
 DOC directory.
 
-This code was developed by Trevor Wood as a tangent to his Ph.D.
-research (which was the development and use of the 3D version). 
-The development was funded by the Navy, Boeing, and NSERC.
-
-Sheryl Grace
-Dept. of Aero. and Mech. Eng. 
-Boston University
-
-_______________________________________________________________
-
+### Code Usage Instructions ###
 To use the BEM code follow these steps:
 
-1) create the input file of interest.  Input info is
-	found in the example input file.
-	a) for a steady flow run, use BEM.1example.in
-		as a guide.
-	b) for a vortex passing a lifting airfoil  you 
-		will need both BEM.1example.in and BEM.2example.in
-	c) for a passing vortex, you will need Vort.****.in
-		and if you want the vortex to follow a specific
-		path (not evolve freely) you will need 
-		Vort.****.mstream
-	d) the input file needs to be named BEM.****.in
-		to be used by the code
+1) create the input file of interest.  Input info is found in the example input file.
 
-2) If you have a specific geometry you need to create that
-	geometry.
+	a) for a steady flow run, use BEM.1example.in as a guide.
+
+	b) for a vortex passing a lifting airfoil you will need both BEM.1example.in and BEM.2example.in
+
+	c) for a passing vortex, you will need Vort.****.in and if you want the vortex to follow a specific path 
+        (not evolve freely) you will need Vort.****.mstream
+
+	d) the input file needs to be named BEM.****.in to be used by the code
+
+2) If you have a specific geometry you need to create that geometry.
+
 	The file should look like 
 		# of airfoil elements  (i.e. 2 if there is a flap)
 		# of points on first airfoil element,  1
@@ -49,8 +38,7 @@ To use the BEM code follow these steps:
 		# of pointon the second airfoil element, 2
 		points (x,y) from trailing edge around top
                         then bottom with trailing edge
-                        repeated at the end of thelist
-		etc.
+                        repeated at the end of the list etc.
 
 3) Compile the code : in SRC type     make
 	The code has been developed on an SGI machine using FORTAN 90.
@@ -71,29 +59,28 @@ To use the BEM code follow these steps:
 	where 1example stands for the ***** in BEM.****.in.
 
 
-	The output is found in BEM_data.****.bin (and Vort_*****.m
-		if a passing vortex is simulated).
+	The output is found in BEM_data.****.bin (and Vort_*****.m) if a passing vortex is simulated).
 	 It consists of :
-%The BEM output structure  contains the following data:
-%
-%   t       time vector
-%   c       airfoil chord length
-%   l       airfoil panel lengths
-%   n       outward normal vectors of airfoil panels
-%   Xb      airfoil nodes           [xn,yn]
-%   Xc      collocation points      [xc,yc]
-%   Xw      wake nodes at t(end)    [xw,yw]
-%   Pb      perturbation velocity potential, phi, at (Xc_i,t_j)
-%   Pbn     phi at Xb using spline inter/extrapolation
-%   Pw      potential jump of wake panels
-%   phidot  time derivative of phi (using 2nd order forw/cent/back)
-%   vt      tangential flow velocity at Xc
-%   Cp      Coefficient of pressure
-%   L       lift coefficient scaled by (rho U^2 c/2)
-%   M       lift moment coef about +x_2 axis scaled by (rho U^2 c^2/2)
-%
-The Vort output simply contains the Xvort and Yvort locations of the
-vortex as it follows along its trajectory.
+        %The BEM output structure  contains the following data:
+
+        %   t       time vector
+        %   c       airfoil chord length
+        %   l       airfoil panel lengths
+        %   n       outward normal vectors of airfoil panels
+        %   Xb      airfoil nodes           [xn,yn]
+        %   Xc      collocation points      [xc,yc]
+        %   Xw      wake nodes at t(end)    [xw,yw]
+        %   Pb      perturbation velocity potential, phi, at (Xc_i,t_j)
+        %   Pbn     phi at Xb using spline inter/extrapolation
+        %   Pw      potential jump of wake panels
+        %   phidot  time derivative of phi (using 2nd order forw/cent/back)
+        %   vt      tangential flow velocity at Xc
+        %   Cp      Coefficient of pressure
+        %   L       lift coefficient scaled by (rho U^2 c/2)
+        %   M       lift moment coef about +x_2 axis scaled by (rho U^2 c^2/2)
+        %
+        The Vort output simply contains the Xvort and Yvort locations of the
+        vortex as it follows along its trajectory.
 
 5) You can view the output using Matlab.  The script BEM2d_readbin.m
 	loads the airfoil data into matlab.  (The scripts were genereated
